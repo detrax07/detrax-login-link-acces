@@ -9,14 +9,14 @@ print("""This is a security program made by detrax to secure a link for personna
 
 time.sleep(3)
 
-username = "defaultusername"
+username = "defaultusername" ##change it by your username
 
 loginuser = input("Put your username please: ")
 if loginuser == username:
     print("username is correct !")
     time.sleep(1)
 
-    password = "defaultpassword"
+    password = "defaultpassword" ##change it byr your default password
     userpassword = input("Put your password: ")
 
     if userpassword == password:
@@ -53,4 +53,5 @@ if loginuser == username:
 
 else:
     print("your username is incorrect, prgramm is closing, ETA: 3 SECONDS.")
+
     time.sleep(3)
